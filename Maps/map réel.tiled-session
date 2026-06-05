@@ -1,0 +1,51 @@
+{
+    "activeFile": "Map.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "Ciel 2.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.5,
+            "scaleInEditor": 1
+        },
+        "Ciel.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.5,
+            "scaleInEditor": 1
+        },
+        "Map.tmx": {
+            "scale": 1,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 1566,
+                "y": 450
+            }
+        },
+        "Props.tsx": {
+            "scaleInDock": 0.5,
+            "scaleInEditor": 1
+        },
+        "Sol.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "C:/Users/fabio/OneDrive/Desktop/Projet seul/Maps",
+    "map.height": 34,
+    "map.lastUsedFormat": "tmx",
+    "map.width": 60,
+    "openFiles": [
+        "Map.tmx",
+        "Ciel 2.tsx"
+    ],
+    "project": "map réel.tiled-project",
+    "recentFiles": [
+        "Ciel 2.tsx",
+        "Map.tmx",
+        "Ciel.tsx",
+        "Props.tsx",
+        "Sol.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx"
+}
